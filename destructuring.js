@@ -1,0 +1,30 @@
+let stu={
+    name:"kavya",
+    eucation:"BE",
+    course:"Python ful stackn with gen AI",
+    skills:{
+        s1:"python",
+        s2:"javascript",
+        s3:"html",
+        s4:"css"
+    },
+    hobbies:{
+        h1:"sinfhj",
+        h2:"asdd",
+        h3:"ddf"
+    }
+}
+let{name,eucation,course,skills}=stu
+let{s1,s2,s3,s4}=skills
+let{h1,h2,h3}=hobbies
+console.log(name);
+console.log(eucation);
+console.log(course);
+console.log();
+console.log(s1);
+console.log(s2);
+console.log(s3);
+console.log(s4);
+console.log(h1);
+console.log(h2);
+console.log(h3);
